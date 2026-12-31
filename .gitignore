@@ -1,0 +1,9 @@
+node_modules
+dist
+dist-ssr
+reports/lighthouse/*.json
+playwright-report
+test-results
+*.local
+.DS_Store
+/freebuff-sites-build/

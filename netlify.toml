@@ -1,0 +1,11 @@
+# Netlify configuration
+# Connect the repository in Netlify and it will use these settings.
+# Every route is prerendered, so no SPA redirect rule is needed.
+# Netlify automatically serves dist/404.html for unknown paths.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"

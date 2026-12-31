@@ -1,0 +1,23 @@
+{
+  "name": "Nexivo AI — Practical AI Automation",
+  "short_name": "Nexivo AI",
+  "description": "Practical AI automation for growing businesses in Pune and beyond.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#FAFAF8",
+  "theme_color": "#FAFAF8",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

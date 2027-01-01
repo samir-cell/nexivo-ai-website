@@ -141,7 +141,7 @@ test.describe("Homepage", () => {
     await page.goto("/");
 
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-      "Less Busywork. More Business Growth.",
+      "Automate Routine Work. Focus on What Matters.",
     );
     await expect(page.getByText("Practical AI automation for businesses in Pune and beyond.")).toBeVisible();
 
@@ -149,6 +149,7 @@ test.describe("Homepage", () => {
       "Your team should focus on business, not repetitive tasks.",
       "Make everyday business operations easier.",
       "Practical solutions for everyday business challenges.",
+      "Connect the tools your business already uses.",
       "Automation that fits the way your business works.",
       "A simple process. Built around your business.",
       "More time for the work that moves your business forward.",
@@ -167,28 +168,29 @@ test.describe("Homepage", () => {
 
   test("the interactive workflow updates when a step is selected", async ({ page }) => {
     await page.goto("/");
-    const hero = page.locator('section[aria-labelledby="hero-heading"]');
-    const liveRegion = hero.locator('[aria-live="polite"]');
+    const demo = page.locator("#automation-demo");
+    const liveRegion = demo.locator('[aria-live="polite"]');
 
-    const firstStep = hero.getByRole("button", { name: /Step 1:.*Customer enquiry/ });
-    const thirdStep = hero.getByRole("button", { name: /Step 3:.*Follow-up sent/ });
+    const firstStep = demo.getByRole("button", { name: /Step 1:.*Customer Enquiry/ });
+    const thirdStep = demo.getByRole("button", { name: /Step 3:.*AI Response/ });
 
     await expect(firstStep).toHaveAttribute("aria-current", "step");
-    await expect(liveRegion).toContainText("Customer enquiry");
+    await expect(liveRegion).toContainText("Customer Enquiry");
+    await expect(liveRegion).toContainText("The benefit:");
 
     await thirdStep.click();
     await expect(thirdStep).toHaveAttribute("aria-current", "step");
     await expect(firstStep).not.toHaveAttribute("aria-current", "step");
-    await expect(liveRegion).toContainText("Follow-up sent");
+    await expect(liveRegion).toContainText("AI Response");
     await expect(liveRegion).toContainText("quick acknowledgement");
 
     // Keyboard activation works too
-    const fifthStep = hero.getByRole("button", { name: /Step 5:.*Customer updated/ });
+    const fifthStep = demo.getByRole("button", { name: /Step 5:.*Follow-up Completed/ });
     await fifthStep.focus();
     await page.keyboard.press("Enter");
     await expect(fifthStep).toHaveAttribute("aria-current", "step");
     await expect(liveRegion).toContainText(
-      "When something changes, the customer hears about it without waiting for someone to send a manual update.",
+      "When something changes or a follow-up is due, the customer hears about it without waiting for someone to send a manual update.",
     );
   });
 
@@ -254,16 +256,16 @@ test.describe("Navigation", () => {
     await page.goto("/about/");
     await primary.getByRole("link", { name: "Nexivo AI — home" }).click();
     await expect(page).toHaveURL(/\/$/);
-    await expect(page.getByRole("heading", { level: 1 })).toContainText("Less Busywork.");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("Automate Routine Work.");
   });
 
-  test("Sectors dropdown opens on hover and with the keyboard, closes on Escape, and links to sector sections", async ({
+  test("Industries dropdown opens on hover and with the keyboard, closes on Escape, and links to sector sections", async ({
     page,
   }, testInfo) => {
     test.skip(testInfo.project.name !== "desktop", "Desktop dropdown test");
 
     await page.goto("/");
-    const trigger = page.getByRole("button", { name: "Open sectors menu" });
+    const trigger = page.getByRole("button", { name: "Open industries menu" });
     const menu = page.locator("#sectors-menu");
 
     await trigger.hover();
@@ -275,12 +277,12 @@ test.describe("Navigation", () => {
     await expect(page).toHaveURL(/\/sectors\/#real-estate$/);
     await expect(page.locator("#real-estate")).toBeInViewport();
     await expect(
-      page.locator('header nav[aria-label="Primary navigation"]').getByRole("link", { name: "Sectors", exact: true }),
+      page.locator('header nav[aria-label="Primary navigation"]').getByRole("link", { name: "Industries", exact: true }),
     ).toHaveAttribute("aria-current", "page");
 
     // Keyboard open and Escape close
     await page.goto("/");
-    const triggerAgain = page.getByRole("button", { name: "Open sectors menu" });
+    const triggerAgain = page.getByRole("button", { name: "Open industries menu" });
     await triggerAgain.focus();
     await page.keyboard.press("Enter");
     await expect(triggerAgain).toHaveAttribute("aria-expanded", "true");
@@ -447,7 +449,7 @@ test.describe("404 page", () => {
 
     await page.getByRole("link", { name: "Back to Homepage" }).click();
     await expect(page).toHaveURL(/\/$/);
-    await expect(page.getByRole("heading", { level: 1 })).toContainText("Less Busywork.");
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("Automate Routine Work.");
 
     await page.goto("/this-page-does-not-exist/");
     await page.getByRole("link", { name: "Explore Services" }).click();
@@ -519,8 +521,8 @@ test.describe("Responsive layout", () => {
     expect(scrollBehavior).toBe("auto");
 
     const step = page
-      .locator('section[aria-labelledby="hero-heading"]')
-      .getByRole("button", { name: /Step 2:.*Lead captured/ });
+      .locator("#automation-demo")
+      .getByRole("button", { name: /Step 2:.*Lead Captured/ });
     await step.click();
     await expect(step).toHaveAttribute("aria-current", "step");
     await expect(page.locator('[aria-live="polite"]')).toContainText(

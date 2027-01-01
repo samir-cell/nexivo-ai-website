@@ -20,9 +20,9 @@ export const routeMeta: RouteMeta[] = [
   {
     path: "/",
     label: "Home",
-    title: "Nexivo AI | AI Automation & Business Solutions in Pune",
+    title: "Nexivo AI | AI Automation Agency in Pune",
     description:
-      "Make business operations simpler with AI and automation. Nexivo AI helps businesses reduce repetitive work, improve customer communication and streamline everyday processes.",
+      "Nexivo AI is an AI automation agency in Pune. We help businesses reduce repetitive work, automate leads and follow-ups, and streamline everyday processes with practical AI and business automation.",
     sitemap: true,
     changeFrequency: "monthly",
     priority: 1.0,
@@ -30,17 +30,17 @@ export const routeMeta: RouteMeta[] = [
   {
     path: "/services/",
     label: "Services",
-    title: "AI Automation Services for Everyday Business Work | Nexivo AI",
+    title: "AI Workflow & Business Automation Services | Nexivo AI",
     description:
-      "Explore practical AI and automation services for lead management, customer communication, workflows, assistants, tool integrations and reporting.",
+      "Explore practical AI workflow automation services in Pune: lead automation, WhatsApp Business and customer communication, process workflows, AI assistants, tool integrations and reporting.",
     sitemap: true,
     changeFrequency: "monthly",
     priority: 0.9,
   },
   {
     path: "/sectors/",
-    label: "Sectors",
-    title: "AI Automation by Industry | Nexivo AI",
+    label: "Industries",
+    title: "AI Automation by Industry in Pune | Nexivo AI",
     description:
       "See how AI and automation can fit real estate, clinics, retail, education, professional services, manufacturing, hospitality and other growing businesses.",
     sitemap: true,

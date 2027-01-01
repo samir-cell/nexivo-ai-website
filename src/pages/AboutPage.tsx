@@ -129,7 +129,7 @@ export function AboutPage() {
           <div className="reveal mt-11 grid gap-4 lg:mt-14 lg:grid-cols-2">
             <div className="rounded-3xl border border-line bg-white p-6 sm:p-8">
               <h3 className="flex items-center gap-3 font-display text-xl font-extrabold tracking-[-0.02em] text-ink">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-accent text-ink">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-accent text-white">
                   <Icon name="Check" className="h-4 w-4" strokeWidth={2.6} />
                 </span>
                 We may be a good fit if…
@@ -137,7 +137,7 @@ export function AboutPage() {
               <ul className="mt-6 space-y-3.5">
                 {fit.forYou.map((item) => (
                   <li key={item} className="flex gap-3 text-[0.95rem] leading-relaxed text-ink/80">
-                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent text-ink">
+                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent text-white">
                       <Icon name="Check" className="h-3 w-3" strokeWidth={2.6} />
                     </span>
                     <span>{item}</span>
@@ -193,7 +193,7 @@ export function AboutPage() {
               <div className="lg:col-span-5 lg:justify-self-end lg:w-full lg:max-w-sm">
                 <div className="rounded-3xl border border-white/10 bg-white/[0.05] p-6">
                   <div className="flex items-center gap-4">
-                    <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-accent text-ink">
+                    <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-accent text-white">
                       <Icon name="MapPin" className="h-6 w-6" strokeWidth={2} />
                     </span>
                     <div>

@@ -83,10 +83,10 @@ const ogHtml = `<!doctype html>
     </div>
     <div class="middle">
       <div class="eyebrow"><span class="dot"></span>Practical AI automation</div>
-      <h1>Less Busywork.<br/><span class="underline">More Business Growth.
-        <svg viewBox="0 0 360 14" preserveAspectRatio="none"><path d="M4 10C82 3 154 4 228 7c50 2 86 3 128 0" fill="none" stroke="#F5A6B8" stroke-width="6" stroke-linecap="round"/></svg>
+      <h1>Automate Routine Work.<br/><span class="underline">Focus on What Matters.
+        <svg viewBox="0 0 360 14" preserveAspectRatio="none"><path d="M4 10C82 3 154 4 228 7c50 2 86 3 128 0" fill="none" stroke="#6558E8" stroke-width="6" stroke-linecap="round"/></svg>
       </span></h1>
-      <p class="sub">Simpler everyday operations for growing businesses.</p>
+      <p class="sub">Practical AI automation for growing businesses.</p>
     </div>
     <div class="bottom">
       <div class="cta">Discuss Your Business <span style="font-size:24px;line-height:1">→</span></div>

@@ -66,10 +66,10 @@ export function WorkflowExplorer() {
                     <span
                       className={`relative z-10 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border transition-all duration-300 ${
                         isActive
-                          ? "border-ink bg-ink text-white ring-4 ring-accent/45"
+                          ? "border-ink bg-ink text-white ring-4 ring-accent/30"
                           : isDone
-                            ? "border-accent bg-accent text-ink"
-                            : "border-line bg-white text-muted group-hover:border-ink/30 group-hover:text-ink"
+                            ? "border-accent bg-accent text-white"
+                            : "border-line bg-white text-muted group-hover:border-accent/50 group-hover:text-ink"
                       }`}
                     >
                       <Icon name={step.icon} className="h-[1.15rem] w-[1.15rem]" />
@@ -104,7 +104,7 @@ export function WorkflowExplorer() {
         </div>
 
         <div
-          className="relative mt-5 min-h-[12.75rem] rounded-2xl border border-line bg-canvas p-4 sm:mt-6 sm:min-h-[10.5rem] sm:p-5"
+          className="relative mt-5 min-h-[15rem] rounded-2xl border border-line bg-canvas p-4 sm:mt-6 sm:min-h-[12.5rem] sm:p-5"
           aria-live="polite"
         >
           <div className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.13em] text-muted">
@@ -119,6 +119,13 @@ export function WorkflowExplorer() {
           </h3>
           <p className="mt-1.5 max-w-lg text-sm leading-relaxed text-muted sm:text-[0.95rem]">
             {activeStep.detail}
+          </p>
+          <p className="mt-4 flex items-start gap-2.5 rounded-xl border border-accent/25 bg-accent/[0.06] px-3.5 py-2.5 text-sm leading-relaxed text-ink">
+            <Icon name="Sparkles" className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
+            <span>
+              <span className="font-semibold">The benefit: </span>
+              {activeStep.benefit}
+            </span>
           </p>
         </div>
 

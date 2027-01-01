@@ -52,10 +52,13 @@ const organizationSchema: JsonLd = {
     { "@type": "Country", name: site.location.country },
   ],
   knowsAbout: [
+    "AI automation agency",
     "Business process automation",
     "AI automation",
+    "AI workflow automation",
     "Workflow automation",
     "Lead automation",
+    "WhatsApp Business automation",
     "Customer communication automation",
     "Business application integration",
   ],
@@ -131,7 +134,7 @@ export function getHeadData(pathname: string): HeadData {
   const isIndexable = isKnown && !meta.noindex;
   const canonical = isIndexable ? absoluteUrl(meta.path) : null;
   const image = absoluteUrl("/og-image.png");
-  const imageAlt = "Nexivo AI — less busywork, more business growth.";
+  const imageAlt = "Nexivo AI — automate routine work, focus on what matters.";
   const robots = isIndexable ? "index, follow, max-image-preview:large" : "noindex, follow";
 
   const graph: JsonLd[] = [];

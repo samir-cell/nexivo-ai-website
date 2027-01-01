@@ -15,6 +15,7 @@ import { Icon } from "../ui/Icon";
 export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [sectorsOpen, setSectorsOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
 
   const { pathname, hash } = useLocation();
   const current = normalizePath(pathname);
@@ -24,6 +25,14 @@ export function Header() {
   const mobileButtonRef = useRef<HTMLButtonElement>(null);
 
   const isActive = (href: string): boolean => current === normalizePath(href);
+
+  // Add a subtle background and shadow once the page is scrolled.
+  useEffect(() => {
+    const handleScroll = () => setScrolled(window.scrollY > 8);
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   // Close both menus after any navigation.
   useEffect(() => {
@@ -82,7 +91,11 @@ export function Header() {
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
         <nav
           aria-label="Primary navigation"
-          className="rounded-full border border-line/80 bg-white/85 px-3 py-2 shadow-nav backdrop-blur-xl"
+          className={`rounded-full border px-3 py-2 backdrop-blur-xl transition-[background-color,box-shadow,border-color] duration-300 ${
+            scrolled
+              ? "border-line bg-white/95 shadow-nav"
+              : "border-line/70 bg-white/75 shadow-[0_1px_2px_rgba(23,27,46,0.03)]"
+          }`}
         >
           <div className="flex items-center justify-between gap-3">
             <Link to="/" className="rounded-full py-1 pl-1 pr-2">
@@ -123,7 +136,7 @@ export function Header() {
                         <button
                           ref={dropdownButtonRef}
                           type="button"
-                          aria-label="Open sectors menu"
+                          aria-label="Open industries menu"
                           aria-expanded={sectorsOpen}
                           aria-controls="sectors-menu"
                           onClick={() => setSectorsOpen((open) => !open)}
@@ -144,7 +157,7 @@ export function Header() {
                       >
                         <div className="rounded-3xl border border-line bg-white p-3 shadow-float">
                           <p className="px-3 pb-2 pt-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-muted">
-                            Sectors we work with
+                            Industries we work with
                           </p>
                           <ul className="grid grid-cols-2 gap-1">
                             {sectors.map((sector) => (
@@ -168,7 +181,7 @@ export function Header() {
                               onClick={() => setSectorsOpen(false)}
                               className="arrow-link arrow-link--right text-sm"
                             >
-                              View all sectors
+                              View all industries
                               <Icon name="ArrowRight" className="h-4 w-4" />
                             </Link>
                           </div>

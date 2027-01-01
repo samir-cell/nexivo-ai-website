@@ -51,7 +51,7 @@ export function HowWeWorkPage() {
                 <div className="flex flex-wrap items-center gap-4">
                   <span
                     className={`flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl font-display text-lg font-extrabold ${
-                      step.number === "01" ? "bg-accent text-ink" : "bg-ink text-white"
+                      step.number === "01" ? "bg-accent text-white" : "bg-ink text-white"
                     }`}
                   >
                     {step.number}
@@ -81,7 +81,7 @@ export function HowWeWorkPage() {
                     <ul className="mt-3 space-y-2.5">
                       {step.activities.map((activity) => (
                         <li key={activity} className="flex gap-2.5 text-sm leading-relaxed text-ink/80">
-                          <span className="mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-accent text-ink">
+                          <span className="mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-accent text-white">
                             <Icon name="Check" className="h-2.5 w-2.5" strokeWidth={3} />
                           </span>
                           <span>{activity}</span>
@@ -129,7 +129,7 @@ export function HowWeWorkPage() {
                       key={column.title}
                       className="rounded-3xl border border-white/10 bg-white/[0.045] p-6 sm:p-7"
                     >
-                      <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-accent/15 text-accent">
+                      <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-accent/20 text-[#b9b2ff]">
                         <Icon name={column.icon} className="h-5 w-5" />
                       </span>
                       <h3 className="mt-5 font-display text-xl font-extrabold tracking-[-0.02em] text-white">
@@ -140,7 +140,7 @@ export function HowWeWorkPage() {
                           <li key={item} className="flex gap-3 text-sm leading-relaxed text-white/70">
                             <span
                               className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full ${
-                                isBoundaryColumn ? "bg-white/10 text-white/70" : "bg-accent text-ink"
+                                isBoundaryColumn ? "bg-white/10 text-white/70" : "bg-accent text-white"
                               }`}
                             >
                               <Icon

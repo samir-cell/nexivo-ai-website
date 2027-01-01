@@ -24,7 +24,7 @@ export const site = {
   url: "https://nexivoai.com",
   locale: "en_IN",
   language: "en-IN",
-  themeColor: "#FAFAF8",
+  themeColor: "#F8F9FC",
   tagline: "Practical AI automation for growing businesses.",
   description:
     "Nexivo AI helps businesses in Pune and beyond simplify everyday operations with practical AI and automation — so teams spend less time on repetitive work and more time growing the business.",
@@ -61,7 +61,7 @@ export const site = {
   // `hasDropdown` adds a desktop dropdown with links from that section.
   nav: [
     { label: "Services", href: "/services/", hasDropdown: false },
-    { label: "Sectors", href: "/sectors/", hasDropdown: true },
+    { label: "Industries", href: "/sectors/", hasDropdown: true },
     { label: "How We Work", href: "/how-we-work/", hasDropdown: false },
     { label: "About", href: "/about/", hasDropdown: false },
     { label: "Contact", href: "/contact/", hasDropdown: false },

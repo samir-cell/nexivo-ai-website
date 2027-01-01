@@ -106,7 +106,7 @@ export function SectorsPage() {
                               key={opportunity}
                               className="flex gap-3 text-[0.95rem] leading-relaxed text-ink/80"
                             >
-                              <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent text-ink">
+                              <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent text-white">
                                 <Icon name="Check" className="h-3 w-3" strokeWidth={2.6} />
                               </span>
                               <span>{opportunity}</span>

@@ -9,7 +9,7 @@ import type { IconName } from "../lib/icons";
 
 export const hero = {
   eyebrow: "AI automation · Pune, India",
-  headline: "Less Busywork. More Business Growth.",
+  headline: "Automate Routine Work. Focus on What Matters.",
   supporting:
     "From missed enquiries and repetitive admin to slow follow-ups and disconnected tools, Nexivo AI helps businesses simplify everyday work with practical AI and automation.",
   smallLine: "Practical AI automation for businesses in Pune and beyond.",
@@ -28,47 +28,52 @@ export const homeWorkflow = {
   steps: [
     {
       id: "enquiry",
-      label: "Enquire",
-      title: "Customer enquiry",
+      label: "Enquiry",
+      title: "Customer Enquiry",
       short: "A question arrives by email, website form or phone.",
       detail:
         "The workflow picks up the enquiry from the channel you already use, so nothing sits unseen in a shared inbox.",
+      benefit: "No enquiry waits for someone to notice it.",
       icon: "Inbox" as IconName,
     },
     {
       id: "capture",
       label: "Capture",
-      title: "Lead captured",
+      title: "Lead Captured",
       short: "Key details are saved to your lead list or CRM.",
       detail:
         "Name, contact details and the reason for getting in touch are organised in one place. No copy-paste between tools.",
+      benefit: "Your lead list stays complete without manual data entry.",
       icon: "Database" as IconName,
     },
     {
-      id: "follow-up",
+      id: "respond",
       label: "Respond",
-      title: "Follow-up sent",
+      title: "AI Response",
       short: "A timely reply and reminder go out automatically.",
       detail:
-        "The customer gets a quick acknowledgement and a clear next step. Your team does not have to rely on memory.",
-      icon: "Send" as IconName,
+        "AI drafts and sends a quick acknowledgement with a clear next step. Your team reviews what matters and does not reply from scratch.",
+      benefit: "Customers hear back quickly, even during busy hours.",
+      icon: "Sparkles" as IconName,
     },
     {
       id: "notify",
-      label: "Assign",
-      title: "Team notified",
+      label: "Notify",
+      title: "Team Notified",
       short: "The right person gets a short summary.",
       detail:
         "A sales or support owner receives the context they need and knows exactly what to do next.",
+      benefit: "The right person takes over without chasing updates.",
       icon: "Bell" as IconName,
     },
     {
-      id: "update",
-      label: "Update",
-      title: "Customer updated",
+      id: "follow-up",
+      label: "Follow-up",
+      title: "Follow-up Completed",
       short: "Progress updates keep the customer informed.",
       detail:
-        "When something changes, the customer hears about it without waiting for someone to send a manual update.",
+        "When something changes or a follow-up is due, the customer hears about it without waiting for someone to send a manual update.",
+      benefit: "Follow-ups happen on time, not only when someone remembers.",
       icon: "CheckCircle2" as IconName,
     },
   ],
@@ -143,12 +148,23 @@ export const benefitsSection = {
   before: {
     label: "Before",
     title: "Everything depends on memory",
-    steps: ["Enquiry arrives", "Someone notices it later", "Details copied by hand", "Follow-up depends on a reminder"],
+    steps: [
+      "Enquiry arrives",
+      "Someone notices it later",
+      "Details copied manually",
+      "Follow-up depends on reminders",
+    ],
   },
   after: {
     label: "After",
     title: "The process keeps itself moving",
-    steps: ["Enquiry arrives", "Details captured automatically", "Reply and owner assigned", "Follow-up reminder created"],
+    steps: [
+      "Enquiry arrives",
+      "Information captured automatically",
+      "AI assists with initial response",
+      "Lead assigned to the right person",
+      "Follow-up triggered automatically",
+    ],
   },
 };
 
@@ -267,6 +283,28 @@ export const faqSection = {
   heading: "Straight answers to common questions.",
   intro:
     "Straight answers about automation, AI and what working with Nexivo AI looks like. If your question is not here, ask us directly.",
+};
+
+export const integrationsSection = {
+  eyebrow: "Integrations",
+  heading: "Connect the tools your business already uses.",
+  intro:
+    "Automation works best when it fits the tools your team already opens every day. We connect the applications that genuinely need to share information — no rip-and-replace required.",
+  note:
+    "We build these connections through each platform's supported APIs and integrations. This is not a list of partnerships, certifications or official affiliations. If a tool you use is not shown, ask us — we will tell you honestly what is possible.",
+  tools: [
+    { name: "WhatsApp Business", icon: "MessageCircle" as IconName, note: "Enquiry capture and customer updates" },
+    { name: "Google Sheets", icon: "ClipboardList" as IconName, note: "Lead lists and simple trackers" },
+    { name: "Gmail", icon: "Mail" as IconName, note: "Enquiry intake and replies" },
+    { name: "Google Drive", icon: "Database" as IconName, note: "Document collection and storage" },
+    { name: "HubSpot", icon: "Target" as IconName, note: "CRM updates and lead routing" },
+    { name: "Slack", icon: "MessagesSquare" as IconName, note: "Team notifications" },
+    { name: "Notion", icon: "FileText" as IconName, note: "Notes, SOPs and handovers" },
+    { name: "Shopify", icon: "ShoppingBag" as IconName, note: "Order updates and support" },
+    { name: "WordPress", icon: "Blocks" as IconName, note: "Website enquiries and content" },
+    { name: "n8n", icon: "Workflow" as IconName, note: "Workflow orchestration" },
+    { name: "CRM platforms", icon: "UserRoundCheck" as IconName, note: "Customer records and follow-ups" },
+  ],
 };
 
 export const finalCta = {

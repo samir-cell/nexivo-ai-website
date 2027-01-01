@@ -193,7 +193,7 @@ export function ContactPage() {
               <ul className="mt-6 space-y-4">
                 {whatToMention.items.map((item) => (
                   <li key={item} className="flex gap-3 text-[0.95rem] leading-relaxed text-ink/80">
-                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent text-ink">
+                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent text-white">
                       <Icon name="Check" className="h-3 w-3" strokeWidth={2.6} />
                     </span>
                     <span>{item}</span>
@@ -244,10 +244,10 @@ export function ContactPage() {
       {/* Closing note */}
       <section className="pb-20 pt-10 lg:pb-28 lg:pt-14" aria-labelledby="contact-closing-heading">
         <div className="container-page">
-          <div className="relative overflow-hidden rounded-[2rem] bg-accent px-6 py-10 text-ink sm:rounded-[2.5rem] sm:px-10 sm:py-12 lg:px-14">
+  <div className="relative overflow-hidden rounded-[2rem] bg-[linear-gradient(135deg,#6558e8_0%,#5a4fe0_55%,#4779f5_100%)] px-6 py-10 text-white sm:rounded-[2.5rem] sm:px-10 sm:py-12 lg:px-14">
             <div
               aria-hidden="true"
-              className="dot-grid pointer-events-none absolute inset-0 opacity-40 [mask-image:linear-gradient(to_left,black,transparent_70%)]"
+              className="dot-grid-light pointer-events-none absolute inset-0 opacity-40 [mask-image:linear-gradient(to_left,black,transparent_70%)]"
             />
             <div className="relative flex flex-col gap-7 lg:flex-row lg:items-center lg:justify-between">
               <div className="max-w-xl">
@@ -257,7 +257,7 @@ export function ContactPage() {
                 >
                   {closing.heading}
                 </h2>
-                <p className="mt-3 text-base leading-relaxed text-ink/75 sm:text-lg">{closing.copy}</p>
+                <p className="mt-3 text-base leading-relaxed text-white/85 sm:text-lg">{closing.copy}</p>
               </div>
               <div className="flex flex-col gap-3 sm:flex-row lg:shrink-0">
                 {closingLink ? (

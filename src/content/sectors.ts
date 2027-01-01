@@ -31,7 +31,7 @@ export type Sector = {
 };
 
 export const sectorsIntro = {
-  eyebrow: "Sectors",
+  eyebrow: "Industries",
   headline: "Automation that fits the way your business works.",
   homeIntro:
     "Different industries have different pressures. The right starting point is the everyday process that costs your team the most time.",

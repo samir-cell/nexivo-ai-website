@@ -48,7 +48,7 @@ export function Footer() {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`${site.name} on ${social.label}`}
-                    className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-white/80 transition-colors hover:border-accent hover:bg-accent hover:text-ink"
+                    className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 text-white/80 transition-colors hover:border-accent hover:bg-accent hover:text-white"
                   >
                     <Icon name={social.icon} className="h-[1.05rem] w-[1.05rem]" />
                   </a>
@@ -75,8 +75,8 @@ export function Footer() {
           </nav>
 
           {/* Sectors */}
-          <nav aria-label="Sectors" className="lg:col-span-3">
-            <h2 className={headingClass}>Sectors</h2>
+          <nav aria-label="Industries" className="lg:col-span-3">
+            <h2 className={headingClass}>Industries</h2>
             <ul className="mt-5 grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-1">
               {sectors.map((sector) => (
                 <li key={sector.slug}>
